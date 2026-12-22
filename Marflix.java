@@ -456,3 +456,6 @@ public class Marflix extends JFrame {
         SwingUtilities.invokeLater(() -> new Marflix().setVisible(true));
     }
 }
+
+//Mehmet Hakan Toker-170725018
+//Berkin Kaygısız-170725020
