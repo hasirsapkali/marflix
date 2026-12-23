@@ -6,3 +6,4 @@ Uygulamayı çalıştırmak için VS Code'da aşağıda yazan kodları terminal 
 javac -encoding UTF-8 Marflix.java
 -----------------------------------
 java Marflix
+-----------------------------------
